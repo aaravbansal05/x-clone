@@ -9,7 +9,7 @@ from backend.github.keywords import extract_keywords
 from backend.search.ddg_lite import duckduckgo_search
 
 import requests
-
+#flask
 app = Flask(__name__, template_folder="templates", static_folder="static")
 CORS(app)
 
